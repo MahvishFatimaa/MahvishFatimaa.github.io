@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      // Case studies used to live at /#/learn/<name>. Send old links to the real page.
+      ;(function () {
+        function redirectOldLink() {
+          var old = location.hash.match(/^#\/learn\/([\w-]+)/)
+          if (old) {
+            document.documentElement.hidden = true
+            location.replace('/learn/' + old[1] + '/')
+          }
+        }
+        redirectOldLink()
+        addEventListener('hashchange', redirectOldLink)
+      })()
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Why I built Catalyst · Mahvish Fatima</title>
+    <meta name="description" content="A campaign reporting portal that syncs Meta, Google, TikTok, and GA4 metrics into one dashboard, with media plans and approvals built in." />
+    <link rel="canonical" href="https://mahvish.v9dev.in/learn/catalyst/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#0e0e0e" />
+
+    <!-- link previews -->
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Mahvish Fatima" />
+    <meta property="og:url" content="https://mahvish.v9dev.in/learn/catalyst/" />
+    <meta property="og:title" content="Why I built Catalyst · Mahvish Fatima" />
+    <meta property="og:description" content="A campaign reporting portal that syncs Meta, Google, TikTok, and GA4 metrics into one dashboard, with media plans and approvals built in." />
+    <meta property="og:image" content="https://mahvish.v9dev.in/catalyst.jpg" />
+    <meta property="og:image:alt" content="Catalyst" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- tells search engines who this page is about -->
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Why I built Catalyst","description":"A campaign reporting portal that syncs Meta, Google, TikTok, and GA4 metrics into one dashboard, with media plans and approvals built in.","image":"https://mahvish.v9dev.in/catalyst.jpg","mainEntityOfPage":"https://mahvish.v9dev.in/learn/catalyst/","author":{"@type":"Person","name":"Mahvish Fatima","url":"https://mahvish.v9dev.in/"}}</script>
+
+    <!-- without JavaScript the scroll reveal never runs, so show everything -->
+    <noscript><style>.reveal { opacity: 1; transform: none; }</style></noscript>
+    <script type="module" crossorigin src="/assets/index-Dd9gYP8K.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DkZzD6sM.css">
+  </head>
+  <body>
+    <script>
+      // Apply the saved theme before first paint, so the prerendered page
+      // never shows in the wrong theme. Dark is the default.
+      try {
+        if (localStorage.getItem('theme') !== 'light') document.body.classList.add('dark-mode')
+      } catch (e) {
+        document.body.classList.add('dark-mode')
+      }
+    </script>
+    <div id="root"><div class="app" id="top"><div class="theme-toggle-float"><button class="theme-toggle" aria-label="Switch to light mode" title="Switch to light mode"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path></svg></button></div><main class="learn"><a class="learn-back" href="/">← Back to portfolio</a><header class="learn-head"><span class="section-label">Catalyst</span><h1 class="learn-title">Why I built Catalyst</h1><p class="learn-sub">Five ad platforms. One organized portal.</p></header><p class="learn-thesis">Catalyst came from a real headache. C-level clients just want to know what their campaigns are doing and what they’re paying for. Getting them that answer meant chasing approvals, logging into every ad platform, pulling metrics, and rebuilding the same report every month. That became Catalyst: everything in one clear view.</p><div class="learn-body"><h2 class="learn-body-label">What I learned</h2><div class="learn-sec"><span class="learn-sec-num">01</span><div class="learn-sec-main"><h3 class="learn-sec-title">I learned digital marketing for real</h3><p class="learn-sec-body">Building Catalyst forced me to learn what actually matters in a campaign: CPM, CPC, conversions, and the event funnels in GA4. I learned how ads run on Meta, Google Ads, and TikTok, how the data lands in GA4, and how UTM tagging ties it all together. I also ran GCC client campaigns through the product myself, closing the gap between building the system and understanding its daily use.</p></div></div><div class="learn-sec"><span class="learn-sec-num">02</span><div class="learn-sec-main"><h3 class="learn-sec-title">Clearer data made business decisions faster</h3><p class="learn-sec-body">GCC clients no longer had to piece together performance across platforms and monthly decks. Catalyst put media plans, campaign metrics, approvals, and the content calendar into one connected flow, giving decision makers a clearer view of what to scale, change, or stop.</p></div></div><div class="learn-sec"><span class="learn-sec-num">03</span><div class="learn-sec-main"><h3 class="learn-sec-title">I handled the product end to end</h3><p class="learn-sec-body">I stayed responsible across the full product loop: understanding the client workflow, deciding scope, shaping the experience, building the Cloudflare Workers backend, supporting delivery, and using the product in real campaign work.</p></div></div><div class="learn-sec"><span class="learn-sec-num">04</span><div class="learn-sec-main"><h3 class="learn-sec-title">AI helped me ship it fast</h3><p class="learn-sec-body">The window was short, so I worked with Claude the whole way through, using it to think out structure and decisions, not just to write code.</p></div></div></div><div class="learn-outro"><p class="learn-outro-text">There were plenty of hurdles, and each one taught me something. Want the details? Let’s talk.</p><div class="learn-outro-actions"><a class="learn-visit" href="https://www.linkedin.com/in/mahvish-fatimaa" target="_blank" rel="noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a><a class="learn-link" href="https://catalyst.xtrusio.com/" target="_blank" rel="noreferrer">Visit Catalyst<!-- --> <span aria-hidden="true">↗</span></a></div></div></main><footer class="footer"><div class="footer-inner"><div>Built by Mahvish Fatima.</div><div>All rights reserved. ©</div></div></footer></div></div>
+  </body>
+</html>
